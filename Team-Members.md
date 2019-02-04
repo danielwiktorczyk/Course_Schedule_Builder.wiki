@@ -1,0 +1,1 @@
+The following is an account of all team members involved in the project, their responsibilities, and their contact information
