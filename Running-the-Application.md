@@ -1,0 +1,1 @@
+Running the application involves running the Spring backend server, and then the React frontend server. More details to come
