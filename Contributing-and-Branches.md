@@ -21,4 +21,6 @@ Requires at least 1 reviewer (should be from the Backend team) to merge into. Th
 ## Feature (/feature/{userStoryID#}) Branch
 The work associated with a user story should at first be uniquely tied to a feature branch containing its ID number. This makes it much easier to tie PRs to a feature 
 
+## Project Boards
+These pages include a pleasing interface for categorizing issues into columns according to Sprints. An example is illustrated below
 
