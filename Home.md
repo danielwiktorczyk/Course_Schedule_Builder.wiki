@@ -1,3 +1,5 @@
-# Welcome to the Concordia_Course_Builder wiki!
+# Welcome to the Course Schedule Builder wiki!
 
-Here will be featured the ongoing documentation of the SOEN 341 team project. 
+Please refer to the available pages for any information you would like to know about.
+
+For team members, feel free to update the wiki if you have information to add. All should read "**Contributing and Branches**" in order to contribute with minimal hassle!
